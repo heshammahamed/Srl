@@ -3869,3 +3869,14 @@ the condition statement, and replacing the variables by their real values at exe
   test();
 ```
 
+## Casting
+
+---
+
+Variables could be represented by a type other than its real type using `~cast` operator followed by square brackets with the
+type to be represented inside them. As shown in the next example.
+
+```
+  def f : Float;
+  printInteger(f~cast[Int]);
+```
